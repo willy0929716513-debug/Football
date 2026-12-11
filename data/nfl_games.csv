@@ -7468,37 +7468,37 @@ season,week,game_type,gameday,weekday,gametime,home_team,away_team,home_score,aw
 2026,13,REG,2026-12-06,Sunday,16:25,NE,BUF,26,24,7,10,1,outdoors,,,,00-0038476,00-0034857,Tommy DeVito,Josh Allen,Mike Vrabel,Joe Brady,-8.5,358,-462,44.5
 2026,13,REG,2026-12-06,Sunday,20:20,PIT,HOU,13,10,9,7,0,outdoors,,,,00-0034771,00-0039163,Mason Rudolph,C.J. Stroud,Mike McCarthy,DeMeco Ryans,-2.5,110,-130,36.5
 2026,13,REG,2026-12-07,Monday,20:15,SEA,DAL,36,10,8,11,0,outdoors,,,,00-0034869,00-0033077,Sam Darnold,Dak Prescott,Mike Macdonald,Brian Schottenheimer,5.5,-249,205,50.5
-2026,14,REG,2026-12-10,Thursday,20:15,NE,MIN,,,4,4,0,outdoors,fieldturf,,,00-0038476,00-0029604,Tommy DeVito,Kirk Cousins,Mike Vrabel,Kevin O'Connell,-4.5,191,-229,39.5
-2026,14,REG,2026-12-13,Sunday,13:00,BAL,TB,,,14,7,0,outdoors,grass,,,00-0033119,00-0034855,Jacoby Brissett,Baker Mayfield,Jesse Minter,Todd Bowles,2.5,-139,117,43.5
-2026,14,REG,2026-12-13,Sunday,13:00,CAR,NO,,,7,7,1,outdoors,grass,,,00-0039150,00-0039376,Bryce Young,Spencer Rattler,Dave Canales,Kellen Moore,5.5,-246,203,45.5
-2026,14,REG,2026-12-13,Sunday,13:00,CIN,KC,,,7,10,0,outdoors,fieldturf,,,00-0036442,00-0033873,Joe Burrow,Patrick Mahomes,Zac Taylor,Andy Reid,-2.5,122,-144,46.5
-2026,14,REG,2026-12-13,Sunday,13:00,CLE,ATL,,,7,7,0,outdoors,grass,,,00-0040668,00-0027973,Shedeur Sanders,Andy Dalton,Todd Monken,Kevin Stefanski,3.5,-179,151,35.5
-2026,14,REG,2026-12-13,Sunday,13:00,DET,TEN,,,7,7,0,dome,fieldturf,,,00-0033106,00-0040676,Jared Goff,Cam Ward,Dan Campbell,Robert Saleh,9.5,-541,410,54.5
-2026,14,REG,2026-12-13,Sunday,13:00,MIA,CHI,,,7,7,0,outdoors,grass,,,00-0040014,00-0039918,Kyle McCord,Caleb Williams,Jeff Hafley,Ben Johnson,-15.5,800,-1320,40.5
-2026,14,REG,2026-12-13,Sunday,13:00,NYJ,DEN,,,14,7,0,outdoors,fieldturf,,,00-0030565,00-0039732,Geno Smith,Bo Nix,Aaron Glenn,Sean Payton,-3,129,-152,42.5
-2026,14,REG,2026-12-13,Sunday,13:00,PHI,IND,,,7,14,0,outdoors,grass,,,00-0039398,00-0039164,Joe Milton III,Anthony Richardson,Nick Sirianni,Shane Steichen,2.5,-139,118,41.5
-2026,14,REG,2026-12-13,Sunday,13:00,WAS,HOU,,,7,7,0,outdoors,grass,,,00-0039910,00-0039163,Jayden Daniels,C.J. Stroud,Dan Quinn,DeMeco Ryans,-3,132,-157,44.5
-2026,14,REG,2026-12-13,Sunday,16:05,LV,LAC,,,14,7,1,dome,grass,,,00-0041562,00-0036355,Fernando Mendoza,Justin Herbert,Klint Kubiak,Jim Harbaugh,3,-159,134,43.5
-2026,14,REG,2026-12-13,Sunday,16:25,SEA,NYG,,,6,7,0,outdoors,fieldturf,,,00-0034869,00-0039923,Sam Darnold,J.J. McCarthy,Mike Macdonald,John Harbaugh,7,-332,268,40.5
-2026,14,REG,2026-12-13,Sunday,16:25,SF,LA,,,7,10,1,outdoors,grass,,,00-0037834,00-0026498,Brock Purdy,Matthew Stafford,Kyle Shanahan,Sean McVay,5.5,-269,221,46.5
-2026,14,REG,2026-12-13,Sunday,20:20,GB,BUF,,,7,7,0,outdoors,grass,,,00-0036264,00-0034857,Jordan Love,Josh Allen,Matt LaFleur,Joe Brady,-2.5,121,-143,49.5
-2026,14,REG,2026-12-14,Monday,20:15,JAX,PIT,,,8,8,0,outdoors,grass,,,00-0036971,00-0034771,Trevor Lawrence,Mason Rudolph,Liam Coen,Mike McCarthy,6.5,-299,244,38.5
-2026,15,REG,2026-12-17,Thursday,20:15,LAC,SF,,,4,4,0,dome,matrixturf,,,00-0036355,00-0037834,Justin Herbert,Brock Purdy,Jim Harbaugh,Kyle Shanahan,-13.5,690,-1060,46.5
-2026,15,REG,2026-12-19,Saturday,17:00,PHI,SEA,,,6,6,0,outdoors,grass,,,00-0039398,00-0034869,Joe Milton III,Sam Darnold,Nick Sirianni,Mike Macdonald,-7.5,342,-437,40.5
-2026,15,REG,2026-12-19,Saturday,20:20,BUF,CHI,,,6,6,0,outdoors,a_turf,,,00-0034857,00-0039918,Josh Allen,Caleb Williams,Joe Brady,Ben Johnson,1.5,-123,104,52.5
+2026,14,REG,2026-12-10,Thursday,20:15,NE,MIN,,,4,4,0,outdoors,fieldturf,,,00-0038476,00-0029604,Tommy DeVito,Kirk Cousins,Mike Vrabel,Kevin O'Connell,-4.5,195,-235,39.5
+2026,14,REG,2026-12-13,Sunday,13:00,BAL,TB,,,14,7,0,outdoors,grass,,,00-0033119,00-0034855,Jacoby Brissett,Baker Mayfield,Jesse Minter,Todd Bowles,2.5,-138,117,43.5
+2026,14,REG,2026-12-13,Sunday,13:00,CAR,NO,,,7,7,1,outdoors,grass,,,00-0039150,00-0039376,Bryce Young,Spencer Rattler,Dave Canales,Kellen Moore,5.5,-255,210,45.5
+2026,14,REG,2026-12-13,Sunday,13:00,CIN,KC,,,7,10,0,outdoors,fieldturf,,,00-0036442,00-0033873,Joe Burrow,Patrick Mahomes,Zac Taylor,Andy Reid,-2.5,121,-143,47.5
+2026,14,REG,2026-12-13,Sunday,13:00,CLE,ATL,,,7,7,0,outdoors,grass,,,00-0040668,00-0027973,Shedeur Sanders,Andy Dalton,Todd Monken,Kevin Stefanski,3,-173,146,35.5
+2026,14,REG,2026-12-13,Sunday,13:00,DET,TEN,,,7,7,0,dome,fieldturf,,,00-0033106,00-0040676,Jared Goff,Cam Ward,Dan Campbell,Robert Saleh,9.5,-575,431,53.5
+2026,14,REG,2026-12-13,Sunday,13:00,MIA,CHI,,,7,7,0,outdoors,grass,,,00-0040014,00-0039918,Kyle McCord,Caleb Williams,Jeff Hafley,Ben Johnson,-15.5,770,-1260,40.5
+2026,14,REG,2026-12-13,Sunday,13:00,NYJ,DEN,,,14,7,0,outdoors,fieldturf,,,00-0030565,00-0039732,Geno Smith,Bo Nix,Aaron Glenn,Sean Payton,-3,131,-156,42.5
+2026,14,REG,2026-12-13,Sunday,13:00,PHI,IND,,,7,14,0,outdoors,grass,,,00-0039398,00-0039164,Joe Milton III,Anthony Richardson,Nick Sirianni,Shane Steichen,3,-158,133,42.5
+2026,14,REG,2026-12-13,Sunday,13:00,WAS,HOU,,,7,7,0,outdoors,grass,,,00-0039910,00-0039163,Jayden Daniels,C.J. Stroud,Dan Quinn,DeMeco Ryans,-3,133,-157,44.5
+2026,14,REG,2026-12-13,Sunday,16:05,LV,LAC,,,14,7,1,dome,grass,,,00-0041562,00-0036355,Fernando Mendoza,Justin Herbert,Klint Kubiak,Jim Harbaugh,3,-172,145,43.5
+2026,14,REG,2026-12-13,Sunday,16:25,SEA,NYG,,,6,7,0,outdoors,fieldturf,,,00-0034869,00-0039923,Sam Darnold,J.J. McCarthy,Mike Macdonald,John Harbaugh,8.5,-419,329,39.5
+2026,14,REG,2026-12-13,Sunday,16:25,SF,LA,,,7,10,1,outdoors,grass,,,00-0037834,00-0026498,Brock Purdy,Matthew Stafford,Kyle Shanahan,Sean McVay,5.5,-267,219,46.5
+2026,14,REG,2026-12-13,Sunday,20:20,GB,BUF,,,7,7,0,outdoors,grass,,,00-0036264,00-0034857,Jordan Love,Josh Allen,Matt LaFleur,Joe Brady,-2.5,122,-145,50.5
+2026,14,REG,2026-12-14,Monday,20:15,JAX,PIT,,,8,8,0,outdoors,grass,,,00-0036971,00-0034771,Trevor Lawrence,Mason Rudolph,Liam Coen,Mike McCarthy,6.5,-305,248,38.5
+2026,15,REG,2026-12-17,Thursday,20:15,LAC,SF,,,4,4,0,dome,matrixturf,,,00-0036355,00-0037834,Justin Herbert,Brock Purdy,Jim Harbaugh,Kyle Shanahan,-13.5,680,-1060,46.5
+2026,15,REG,2026-12-19,Saturday,17:00,PHI,SEA,,,6,6,0,outdoors,grass,,,00-0039398,00-0034869,Joe Milton III,Sam Darnold,Nick Sirianni,Mike Macdonald,-7.5,341,-437,40.5
+2026,15,REG,2026-12-19,Saturday,20:20,BUF,CHI,,,6,6,0,outdoors,a_turf,,,00-0034857,00-0039918,Josh Allen,Caleb Williams,Joe Brady,Ben Johnson,1.5,-123,104,51.5
 2026,15,REG,2026-12-20,Sunday,13:00,CAR,CIN,,,7,7,0,outdoors,grass,,,00-0039150,00-0036442,Bryce Young,Joe Burrow,Dave Canales,Zac Taylor,-3.5,158,-188,50.5
 2026,15,REG,2026-12-20,Sunday,13:00,GB,MIA,,,7,7,0,outdoors,grass,,,00-0036264,00-0040014,Jordan Love,Kyle McCord,Matt LaFleur,Jeff Hafley,14.5,-1280,780,42.5
 2026,15,REG,2026-12-20,Sunday,13:00,HOU,JAX,,,7,6,1,,astroturf,,,00-0039163,00-0036971,C.J. Stroud,Trevor Lawrence,DeMeco Ryans,Liam Coen,-1.5,-102,-116,47.5
 2026,15,REG,2026-12-20,Sunday,13:00,NYG,CLE,,,7,7,0,outdoors,fieldturf,,,00-0039923,00-0040668,J.J. McCarthy,Shedeur Sanders,John Harbaugh,Todd Monken,3,-148,125,40.5
-2026,15,REG,2026-12-20,Sunday,13:00,PIT,BAL,,,6,7,1,outdoors,grass,,,00-0034771,00-0033119,Mason Rudolph,Jacoby Brissett,Mike McCarthy,Jesse Minter,2.5,-145,123,40.5
-2026,15,REG,2026-12-20,Sunday,13:00,TB,NO,,,7,7,1,outdoors,grass,,,00-0034855,00-0039376,Baker Mayfield,Spencer Rattler,Todd Bowles,Kellen Moore,6,-257,212,42.5
-2026,15,REG,2026-12-20,Sunday,13:00,TEN,IND,,,7,7,1,outdoors,grass,,,00-0040676,00-0039164,Cam Ward,Anthony Richardson,Robert Saleh,Shane Steichen,2.5,-140,118,46.5
-2026,15,REG,2026-12-20,Sunday,13:00,WAS,ATL,,,7,7,0,outdoors,grass,,,00-0039910,00-0027973,Jayden Daniels,Andy Dalton,Dan Quinn,Kevin Stefanski,5.5,-238,197,42.5
-2026,15,REG,2026-12-20,Sunday,16:05,ARI,NYJ,,,14,7,0,,grass,,,00-0039577,00-0030565,Kedon Slovis,Geno Smith,Mike LaFleur,Aaron Glenn,-3,148,-177,45.5
-2026,15,REG,2026-12-20,Sunday,16:25,LA,DAL,,,7,13,0,dome,matrixturf,,,00-0026498,00-0033077,Matthew Stafford,Dak Prescott,Sean McVay,Brian Schottenheimer,6.5,-262,216,51.5
-2026,15,REG,2026-12-20,Sunday,16:25,LV,DEN,,,7,7,1,dome,grass,,,00-0041562,00-0039732,Fernando Mendoza,Bo Nix,Klint Kubiak,Sean Payton,-4.5,177,-212,43.5
-2026,15,REG,2026-12-20,Sunday,20:20,MIN,DET,,,10,7,1,dome,sportturf,,,00-0029604,00-0033106,Kirk Cousins,Jared Goff,Kevin O'Connell,Dan Campbell,2.5,-142,120,45.5
-2026,15,REG,2026-12-21,Monday,20:15,KC,NE,,,8,11,0,outdoors,grass,,,00-0033873,00-0038476,Patrick Mahomes,Tommy DeVito,Andy Reid,Mike Vrabel,9.5,-546,413,42.5
+2026,15,REG,2026-12-20,Sunday,13:00,PIT,BAL,,,6,7,1,outdoors,grass,,,00-0034771,00-0033119,Mason Rudolph,Jacoby Brissett,Mike McCarthy,Jesse Minter,2.5,-144,121,40.5
+2026,15,REG,2026-12-20,Sunday,13:00,TB,NO,,,7,7,1,outdoors,grass,,,00-0034855,00-0039376,Baker Mayfield,Spencer Rattler,Todd Bowles,Kellen Moore,6,-256,211,42.5
+2026,15,REG,2026-12-20,Sunday,13:00,TEN,IND,,,7,7,1,outdoors,grass,,,00-0040676,00-0039164,Cam Ward,Anthony Richardson,Robert Saleh,Shane Steichen,2.5,-139,118,46.5
+2026,15,REG,2026-12-20,Sunday,13:00,WAS,ATL,,,7,7,0,outdoors,grass,,,00-0039910,00-0027973,Jayden Daniels,Andy Dalton,Dan Quinn,Kevin Stefanski,5.5,-238,198,42.5
+2026,15,REG,2026-12-20,Sunday,16:05,ARI,NYJ,,,14,7,0,,grass,,,00-0039577,00-0030565,Kedon Slovis,Geno Smith,Mike LaFleur,Aaron Glenn,-3,149,-177,45.5
+2026,15,REG,2026-12-20,Sunday,16:25,LA,DAL,,,7,13,0,dome,matrixturf,,,00-0026498,00-0033077,Matthew Stafford,Dak Prescott,Sean McVay,Brian Schottenheimer,6.5,-263,217,51.5
+2026,15,REG,2026-12-20,Sunday,16:25,LV,DEN,,,7,7,1,dome,grass,,,00-0041562,00-0039732,Fernando Mendoza,Bo Nix,Klint Kubiak,Sean Payton,-4.5,179,-214,43.5
+2026,15,REG,2026-12-20,Sunday,20:20,MIN,DET,,,10,7,1,dome,sportturf,,,00-0029604,00-0033106,Kirk Cousins,Jared Goff,Kevin O'Connell,Dan Campbell,,,,
+2026,15,REG,2026-12-21,Monday,20:15,KC,NE,,,8,11,0,outdoors,grass,,,00-0033873,00-0038476,Patrick Mahomes,Tommy DeVito,Andy Reid,Mike Vrabel,,,,
 2026,16,REG,2026-12-24,Thursday,20:15,PHI,HOU,,,5,4,0,outdoors,grass,,,,,,,Nick Sirianni,DeMeco Ryans,,,,
 2026,16,REG,2026-12-25,Friday,13:00,CHI,GB,,,6,5,1,outdoors,grass,,,,,,,Ben Johnson,Matt LaFleur,,,,
 2026,16,REG,2026-12-25,Friday,16:30,DEN,BUF,,,5,6,0,outdoors,grass,,,,,,,Sean Payton,Joe Brady,,,,
