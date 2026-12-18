@@ -1,6 +1,6 @@
 {
   "start_season": 2015,
-  "generated_at": "2026-12-17T16:24:19Z",
+  "generated_at": "2026-12-18T16:08:27Z",
   "games": [
     {
       "season": 2015,
@@ -103552,6 +103552,38 @@
       "recommendation_type": "moneyline",
       "recommendation_team": "JAX",
       "recommendation_confidence": 0.683,
+      "recommendation_correct": true
+    },
+    {
+      "season": 2026,
+      "week": "15",
+      "game_type": "REG",
+      "date": "2026-12-17",
+      "home_team": "LAC",
+      "away_team": "SF",
+      "home_name_zh": "\u6d1b\u6749\u78ef\u96fb\u5149",
+      "away_name_zh": "\u820a\u91d1\u5c7149\u4eba",
+      "home_score": 21,
+      "away_score": 31,
+      "elo_home_win_prob": 0.1676,
+      "elo_predicted_margin": -12.6,
+      "elo_correct": true,
+      "adv_home_win_prob": 0.1759,
+      "adv_predicted_margin": -11.8,
+      "adv_correct": true,
+      "market_home_win_prob": 0.1934,
+      "market_spread": -9.5,
+      "market_correct": true,
+      "blend_home_win_prob": 0.1916,
+      "blend_predicted_margin": -9.7,
+      "blend_correct": true,
+      "ats_edge": -0.2,
+      "ats_cover_prob_home": 0.4928,
+      "ats_confidence": 0.5072,
+      "moneyline_confidence": 0.8084,
+      "recommendation_type": "moneyline",
+      "recommendation_team": "SF",
+      "recommendation_confidence": 0.8084,
       "recommendation_correct": true
     }
   ]
