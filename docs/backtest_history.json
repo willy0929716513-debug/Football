@@ -1,6 +1,6 @@
 {
   "start_season": 2015,
-  "generated_at": "2026-12-21T19:44:28Z",
+  "generated_at": "2026-12-22T17:28:07Z",
   "games": [
     {
       "season": 2015,
@@ -104032,6 +104032,38 @@
       "recommendation_type": "moneyline",
       "recommendation_team": "MIN",
       "recommendation_confidence": 0.6289,
+      "recommendation_correct": false
+    },
+    {
+      "season": 2026,
+      "week": "15",
+      "game_type": "REG",
+      "date": "2026-12-21",
+      "home_team": "KC",
+      "away_team": "NE",
+      "home_name_zh": "\u582a\u85a9\u65af\u57ce\u914b\u9577",
+      "away_name_zh": "\u65b0\u82f1\u683c\u862d\u611b\u570b\u8005",
+      "home_score": 20,
+      "away_score": 23,
+      "elo_home_win_prob": 0.6084,
+      "elo_predicted_margin": 3.5,
+      "elo_correct": false,
+      "adv_home_win_prob": 0.6022,
+      "adv_predicted_margin": 3.1,
+      "adv_correct": false,
+      "market_home_win_prob": 0.8309,
+      "market_spread": 10.5,
+      "market_correct": false,
+      "blend_home_win_prob": 0.8137,
+      "blend_predicted_margin": 9.8,
+      "blend_correct": false,
+      "ats_edge": -0.7,
+      "ats_cover_prob_home": 0.4767,
+      "ats_confidence": 0.5233,
+      "moneyline_confidence": 0.8137,
+      "recommendation_type": "moneyline",
+      "recommendation_team": "KC",
+      "recommendation_confidence": 0.8137,
       "recommendation_correct": false
     }
   ]
