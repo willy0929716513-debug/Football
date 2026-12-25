@@ -1,6 +1,6 @@
 {
   "start_season": 2015,
-  "generated_at": "2026-12-24T17:08:22Z",
+  "generated_at": "2026-12-25T17:09:46Z",
   "games": [
     {
       "season": 2015,
@@ -104065,6 +104065,38 @@
       "recommendation_team": "KC",
       "recommendation_confidence": 0.8137,
       "recommendation_correct": false
+    },
+    {
+      "season": 2026,
+      "week": "16",
+      "game_type": "REG",
+      "date": "2026-12-24",
+      "home_team": "PHI",
+      "away_team": "HOU",
+      "home_name_zh": "\u8cbb\u57ce\u8001\u9df9",
+      "away_name_zh": "\u4f11\u58eb\u9813\u5fb7\u5dde\u4eba",
+      "home_score": 13,
+      "away_score": 17,
+      "elo_home_win_prob": 0.3732,
+      "elo_predicted_margin": -4.1,
+      "elo_correct": true,
+      "adv_home_win_prob": 0.3912,
+      "adv_predicted_margin": -3.3,
+      "adv_correct": true,
+      "market_home_win_prob": 0.287,
+      "market_spread": -6.5,
+      "market_correct": true,
+      "blend_home_win_prob": 0.2967,
+      "blend_predicted_margin": -6.2,
+      "blend_correct": true,
+      "ats_edge": 0.3,
+      "ats_cover_prob_home": 0.5101,
+      "ats_confidence": 0.5101,
+      "moneyline_confidence": 0.7033,
+      "recommendation_type": "moneyline",
+      "recommendation_team": "HOU",
+      "recommendation_confidence": 0.7033,
+      "recommendation_correct": true
     }
   ]
 }
