@@ -1,6 +1,6 @@
 {
   "start_season": 2015,
-  "generated_at": "2026-12-28T20:42:09Z",
+  "generated_at": "2026-12-29T17:49:51Z",
   "games": [
     {
       "season": 2015,
@@ -104544,6 +104544,38 @@
       "recommendation_type": "moneyline",
       "recommendation_team": "JAX",
       "recommendation_confidence": 0.6065,
+      "recommendation_correct": true
+    },
+    {
+      "season": 2026,
+      "week": "16",
+      "game_type": "REG",
+      "date": "2026-12-28",
+      "home_team": "DET",
+      "away_team": "NYG",
+      "home_name_zh": "\u5e95\u7279\u5f8b\u96c4\u7345",
+      "away_name_zh": "\u7d10\u7d04\u5de8\u4eba",
+      "home_score": 17,
+      "away_score": 10,
+      "elo_home_win_prob": 0.7394,
+      "elo_predicted_margin": 8.2,
+      "elo_correct": true,
+      "adv_home_win_prob": 0.7476,
+      "adv_predicted_margin": 8.3,
+      "adv_correct": true,
+      "market_home_win_prob": 0.7517,
+      "market_spread": 7.0,
+      "market_correct": true,
+      "blend_home_win_prob": 0.7513,
+      "blend_predicted_margin": 7.1,
+      "blend_correct": true,
+      "ats_edge": 0.1,
+      "ats_cover_prob_home": 0.5041,
+      "ats_confidence": 0.5041,
+      "moneyline_confidence": 0.7513,
+      "recommendation_type": "moneyline",
+      "recommendation_team": "DET",
+      "recommendation_confidence": 0.7513,
       "recommendation_correct": true
     }
   ]
