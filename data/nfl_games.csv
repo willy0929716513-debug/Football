@@ -7515,22 +7515,22 @@ season,week,game_type,gameday,weekday,gametime,home_team,away_team,home_score,aw
 2026,16,REG,2026-12-27,Sunday,16:25,KC,SF,20,9,6,10,0,outdoors,,,,00-0033873,00-0037834,Patrick Mahomes,Brock Purdy,Andy Reid,Kyle Shanahan,-1.5,104,-123,47.5
 2026,16,REG,2026-12-27,Sunday,20:20,DAL,JAX,24,30,7,7,0,closed,,,,00-0033077,00-0036971,Dak Prescott,Trevor Lawrence,Brian Schottenheimer,Liam Coen,-3,138,-163,57.5
 2026,16,REG,2026-12-28,Monday,20:15,DET,NYG,17,10,8,8,0,dome,,,,00-0033106,00-0039923,Jared Goff,J.J. McCarthy,Dan Campbell,John Harbaugh,7,-359,287,50.5
-2026,17,REG,2026-12-31,Thursday,20:15,CIN,BAL,,,5,4,1,outdoors,fieldturf,,,00-0036442,00-0033119,Joe Burrow,Jacoby Brissett,Zac Taylor,Jesse Minter,10.5,-587,438,51.5
-2026,17,REG,2027-01-02,Saturday,16:30,JAX,WAS,,,6,7,0,outdoors,grass,,,00-0036971,00-0039910,Trevor Lawrence,Jayden Daniels,Liam Coen,Dan Quinn,6.5,-310,252,43.5
-2026,17,REG,2027-01-02,Saturday,20:00,LAC,KC,,,6,6,1,dome,matrixturf,,,00-0036355,00-0033873,Justin Herbert,Patrick Mahomes,Jim Harbaugh,Andy Reid,-7.5,316,-400,43.5
-2026,17,REG,2027-01-03,Sunday,13:00,ATL,NO,,,7,7,1,,fieldturf,,,00-0035710,00-0039376,Daniel Jones,Spencer Rattler,Kevin Stefanski,Kellen Moore,-2.5,113,-133,45.5
-2026,17,REG,2027-01-03,Sunday,13:00,CAR,SEA,,,7,9,0,outdoors,grass,,,00-0039150,00-0034869,Bryce Young,Sam Darnold,Dave Canales,Mike Macdonald,-3.5,162,-194,45.5
-2026,17,REG,2027-01-03,Sunday,13:00,CLE,IND,,,7,8,0,outdoors,grass,,,00-0040668,00-0039164,Shedeur Sanders,Anthony Richardson,Todd Monken,Shane Steichen,6.5,-293,239,41.5
-2026,17,REG,2027-01-03,Sunday,13:00,DAL,NYG,,,7,6,1,,matrixturf,,,00-0033077,00-0039923,Dak Prescott,J.J. McCarthy,Brian Schottenheimer,John Harbaugh,3,-162,137,53.5
-2026,17,REG,2027-01-03,Sunday,13:00,MIA,BUF,,,7,9,1,outdoors,grass,,,00-0040014,00-0034857,Kyle McCord,Josh Allen,Jeff Hafley,Joe Brady,-15.5,860,-1460,43.5
-2026,17,REG,2027-01-03,Sunday,13:00,NYJ,MIN,,,7,8,0,outdoors,fieldturf,,,00-0030565,00-0029604,Geno Smith,Kirk Cousins,Aaron Glenn,Kevin O'Connell,-4.5,165,-196,38.5
-2026,17,REG,2027-01-03,Sunday,13:00,TB,LA,,,7,9,0,outdoors,grass,,,00-0034855,00-0026498,Baker Mayfield,Matthew Stafford,Todd Bowles,Sean McVay,-3.5,163,-195,40.5
-2026,17,REG,2027-01-03,Sunday,13:00,TEN,PIT,,,7,7,0,outdoors,grass,,,00-0040676,00-0040203,Cam Ward,Will Howard,Robert Saleh,Mike McCarthy,-2.5,120,-142,38.5
-2026,17,REG,2027-01-03,Sunday,16:05,ARI,LV,,,7,7,0,,grass,,,00-0039577,00-0041562,Kedon Slovis,Fernando Mendoza,Mike LaFleur,Klint Kubiak,-5.5,212,-257,46.5
-2026,17,REG,2027-01-03,Sunday,16:25,CHI,DET,,,9,6,1,outdoors,grass,,,00-0039918,00-0033106,Caleb Williams,Jared Goff,Ben Johnson,Dan Campbell,5.5,-240,198,49.5
-2026,17,REG,2027-01-03,Sunday,16:25,SF,PHI,,,7,10,0,outdoors,grass,,,00-0037834,00-0039398,Brock Purdy,Joe Milton III,Kyle Shanahan,Nick Sirianni,16.5,-1820,980,41.5
-2026,17,REG,2027-01-03,Sunday,20:20,NE,DEN,,,7,9,0,outdoors,fieldturf,,,00-0038476,00-0039732,Tommy DeVito,Bo Nix,Mike Vrabel,Sean Payton,-2.5,120,-142,38.5
-2026,17,REG,2027-01-04,Monday,20:15,GB,HOU,,,10,11,0,outdoors,grass,,,00-0036264,00-0039163,Jordan Love,C.J. Stroud,Matt LaFleur,DeMeco Ryans,3.5,-174,146,41.5
+2026,17,REG,2026-12-31,Thursday,20:15,CIN,BAL,37,30,5,4,1,outdoors,,,,00-0036442,00-0033119,Joe Burrow,Jacoby Brissett,Zac Taylor,Jesse Minter,10.5,-586,437,52.5
+2026,17,REG,2027-01-02,Saturday,16:30,JAX,WAS,,,6,7,0,outdoors,grass,,,00-0036971,00-0039910,Trevor Lawrence,Jayden Daniels,Liam Coen,Dan Quinn,6.5,-307,250,43.5
+2026,17,REG,2027-01-02,Saturday,20:00,LAC,KC,,,6,6,1,dome,matrixturf,,,00-0036355,00-0033873,Justin Herbert,Patrick Mahomes,Jim Harbaugh,Andy Reid,-7.5,316,-399,44.5
+2026,17,REG,2027-01-03,Sunday,13:00,ATL,NO,,,7,7,1,,fieldturf,,,00-0035710,00-0039376,Daniel Jones,Spencer Rattler,Kevin Stefanski,Kellen Moore,-2.5,112,-132,45.5
+2026,17,REG,2027-01-03,Sunday,13:00,CAR,SEA,,,7,9,0,outdoors,grass,,,00-0039150,00-0034869,Bryce Young,Sam Darnold,Dave Canales,Mike Macdonald,-3.5,168,-201,45.5
+2026,17,REG,2027-01-03,Sunday,13:00,CLE,IND,,,7,8,0,outdoors,grass,,,00-0040668,00-0039164,Shedeur Sanders,Anthony Richardson,Todd Monken,Shane Steichen,6.5,-305,248,41.5
+2026,17,REG,2027-01-03,Sunday,13:00,DAL,NYG,,,7,6,1,,matrixturf,,,00-0033077,00-0039923,Dak Prescott,J.J. McCarthy,Brian Schottenheimer,John Harbaugh,3,-158,133,53.5
+2026,17,REG,2027-01-03,Sunday,13:00,MIA,BUF,,,7,9,1,outdoors,grass,,,00-0040014,00-0034857,Kyle McCord,Josh Allen,Jeff Hafley,Joe Brady,-16.5,990,-1840,44.5
+2026,17,REG,2027-01-03,Sunday,13:00,NYJ,MIN,,,7,8,0,outdoors,fieldturf,,,00-0030565,00-0029604,Geno Smith,Kirk Cousins,Aaron Glenn,Kevin O'Connell,-3.5,162,-194,38.5
+2026,17,REG,2027-01-03,Sunday,13:00,TB,LA,,,7,9,0,outdoors,grass,,,00-0034855,00-0026498,Baker Mayfield,Matthew Stafford,Todd Bowles,Sean McVay,-3.5,160,-191,40.5
+2026,17,REG,2027-01-03,Sunday,13:00,TEN,PIT,,,7,7,0,outdoors,grass,,,00-0040676,00-0040203,Cam Ward,Will Howard,Robert Saleh,Mike McCarthy,-2.5,123,-146,38.5
+2026,17,REG,2027-01-03,Sunday,16:05,ARI,LV,,,7,7,0,,grass,,,00-0039577,00-0041562,Kedon Slovis,Fernando Mendoza,Mike LaFleur,Klint Kubiak,-4.5,194,-233,46.5
+2026,17,REG,2027-01-03,Sunday,16:25,CHI,DET,,,9,6,1,outdoors,grass,,,00-0039918,00-0033106,Caleb Williams,Jared Goff,Ben Johnson,Dan Campbell,6,-235,195,49.5
+2026,17,REG,2027-01-03,Sunday,16:25,SF,PHI,,,7,10,0,outdoors,grass,,,00-0037834,00-0039398,Brock Purdy,Joe Milton III,Kyle Shanahan,Nick Sirianni,15.5,-1340,810,38.5
+2026,17,REG,2027-01-03,Sunday,20:20,NE,DEN,,,7,9,0,outdoors,fieldturf,,,00-0038476,00-0039732,Tommy DeVito,Bo Nix,Mike Vrabel,Sean Payton,-2.5,125,-148,38.5
+2026,17,REG,2027-01-04,Monday,20:15,GB,HOU,,,10,11,0,outdoors,grass,,,00-0036264,00-0039163,Jordan Love,C.J. Stroud,Matt LaFleur,DeMeco Ryans,3.5,-176,148,41.5
 2026,18,REG,2027-01-10,Sunday,13:00,ARI,SF,,,7,7,1,,grass,,,,,,,Mike LaFleur,Kyle Shanahan,,,,
 2026,18,REG,2027-01-10,Sunday,13:00,BAL,PIT,,,10,7,1,outdoors,grass,,,,,,,Jesse Minter,Mike McCarthy,,,,
 2026,18,REG,2027-01-10,Sunday,13:00,BUF,NYJ,,,7,7,1,outdoors,a_turf,,,,,,,Joe Brady,Aaron Glenn,,,,

@@ -1,6 +1,6 @@
 {
   "start_season": 2015,
-  "generated_at": "2026-12-31T17:46:47Z",
+  "generated_at": "2027-01-01T18:01:45Z",
   "games": [
     {
       "season": 2015,
@@ -104576,6 +104576,38 @@
       "recommendation_type": "moneyline",
       "recommendation_team": "DET",
       "recommendation_confidence": 0.7513,
+      "recommendation_correct": true
+    },
+    {
+      "season": 2026,
+      "week": "17",
+      "game_type": "REG",
+      "date": "2026-12-31",
+      "home_team": "CIN",
+      "away_team": "BAL",
+      "home_name_zh": "\u8f9b\u8f9b\u90a3\u63d0\u5b5f\u52a0\u62c9\u864e",
+      "away_name_zh": "\u5df4\u723e\u7684\u6469\u70cf\u9d09",
+      "home_score": 37,
+      "away_score": 30,
+      "elo_home_win_prob": 0.7382,
+      "elo_predicted_margin": 8.1,
+      "elo_correct": true,
+      "adv_home_win_prob": 0.7323,
+      "adv_predicted_margin": 7.8,
+      "adv_correct": true,
+      "market_home_win_prob": 0.821,
+      "market_spread": 10.5,
+      "market_correct": true,
+      "blend_home_win_prob": 0.8133,
+      "blend_predicted_margin": 10.2,
+      "blend_correct": true,
+      "ats_edge": -0.3,
+      "ats_cover_prob_home": 0.4915,
+      "ats_confidence": 0.5085,
+      "moneyline_confidence": 0.8133,
+      "recommendation_type": "moneyline",
+      "recommendation_team": "CIN",
+      "recommendation_confidence": 0.8133,
       "recommendation_correct": true
     }
   ]
